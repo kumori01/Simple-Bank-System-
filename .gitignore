@@ -1,0 +1,22 @@
+# Compiled files
+bin/
+obj/
+*.exe
+*.dll
+
+# User settings
+.vs/
+*.user
+*.suo
+
+# Mac specific
+.DS_Store
+__MACOSX/
+
+# IDE folders
+.idea/
+.vscode/
+
+# Build results
+*.log
+*.tmp
